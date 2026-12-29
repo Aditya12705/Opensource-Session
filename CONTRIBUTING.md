@@ -1,0 +1,2 @@
+# Contributing
+Choose one of the four workshop challenges, fork this repository, create a branch, make a focused change, and test it. Open your practice pull request against **your own fork's main branch**, not upstream. Include expected and observed behavior, actual test cases, and limitations. Do not add credentials, third-party copyrighted assets, or personal student data. Follow the license and be respectful in reviews.
